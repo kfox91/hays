@@ -1,0 +1,5 @@
+# settings for run.py; any of these can be overridden with env vars, e.g. DESTINATION_NAME=filesystem
+
+# "duckdb" for local testing, "filesystem" for the MinIO bucket (settings in .dlt/secrets.toml)
+destination_name = "duckdb"
+dataset_name = "stripe"

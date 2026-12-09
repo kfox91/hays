@@ -1,0 +1,10 @@
+.venv
+.env
+.env.*
+.dlt/secrets.toml
+*.duckdb
+*.json
+lake
+old
+samples
+scripts

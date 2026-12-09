@@ -1,0 +1,9 @@
+[project]
+name = "hays"
+version = "0.1.0"
+description = "Stripe to data lake pipeline"
+requires-python = ">=3.14"
+dependencies = [
+    "dlt[duckdb,s3,parquet]==1.32.0",
+    "stripe==16.1.0",
+]

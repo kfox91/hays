@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.*
+.dlt/secrets.toml
+
+# local environment and caches
+.venv/
+__pycache__/
+
+# local data
+*.json
+*.duckdb
+*.duckdb.wal
+lake/
+
+# not part of the pipeline
+old/
+samples/
+scripts/
+docs/
